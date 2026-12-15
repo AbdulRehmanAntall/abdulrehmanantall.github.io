@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Abdul Rehman Antall</title>
-  <meta name="description" content="Abdul Rehman Antall. Computer Science undergraduate at FAST-NUCES, Lahore, working on reliable language model reasoning, low-resource NLP and tokenization.">
+  <meta name="description" content="Abdul Rehman Antall. Final-year Computer Science undergraduate at FAST-NUCES, Lahore, working on language models.">
   <meta name="author" content="Abdul Rehman Antall">
   <meta name="theme-color" content="#f26522">
   <link rel="canonical" href="https://abdulrehmanantall.github.io/">
@@ -54,18 +54,16 @@
         <h1>Abdul Rehman Antall</h1>
         <p class="role">BS Computer Science, FAST-NUCES, Lahore</p>
 
-        <p>
-          I study when language models can be trusted: how tokenizers shape what models learn in low-resource languages,
-          and how symbolic checks can make their reasoning verifiable. I am a Research Assistant with
-          Dr.&nbsp;Maryam&nbsp;Bashir, and was a Mitacs Globalink Research Intern with Dr.&nbsp;Baidya&nbsp;Nath&nbsp;Saha
-          at Concordia University of Edmonton.
+        <p class="lede">
+          I'm a final-year Computer Science undergraduate. I like to work on language models: how they learn,
+          where they break, and how to make them smaller and more trustworthy.
         </p>
 
-        <p class="callout">Applying for thesis-based MSc programs, Fall 2027.</p>
+        <p class="callout">Open to research roles in industry and to thesis-based MSc programs for Fall 2027.</p>
 
         <nav class="links" aria-label="Profiles">
+          <a class="btn" href="assets/cv.pdf" target="_blank" rel="noopener">CV</a>
           <a href="mailto:abdulrehmanantall1@gmail.com">Email</a>
-          <a href="assets/cv.pdf" target="_blank" rel="noopener">CV</a>
           <a href="https://scholar.google.com/citations?hl=en&amp;user=kawTB9kAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
           <a href="https://github.com/AbdulRehmanAntall" target="_blank" rel="noopener">GitHub</a>
           <a href="https://www.linkedin.com/in/abdul-rehman-antall-/" target="_blank" rel="noopener">LinkedIn</a>
@@ -76,27 +74,33 @@
     <section>
       <h2>Research interests</h2>
       <ul class="interests">
-        <li>Reliable reasoning in language models</li>
-        <li>Adaptive learning and learner modeling</li>
-        <li>Low-resource and multilingual NLP</li>
-        <li>Tokenization and morphology</li>
+        <li><b>Reliable reasoning in language models.</b> When can a model's reasoning be trusted, and how can symbolic tools make that trust checkable instead of assumed?</li>
+        <li><b>Tokenization and morphology.</b> What a tokenizer actually changes, measured with controls that vary one factor at a time.</li>
+        <li><b>Low-resource and multilingual NLP.</b> Speech and text models for languages with little data, such as Urdu, Amharic, Hausa and Tagalog.</li>
+        <li><b>Efficient and robust models.</b> Quantization, pruning and distillation for edge devices, and what compression costs in accuracy and guarantees.</li>
+        <li><b>Adaptive learning.</b> Tutors that work out why a learner is stuck, not only whether the answer is right.</li>
       </ul>
     </section>
 
     <section>
       <h2>News</h2>
       <ul class="dated">
+        <li><time>Dec 2026</time><span>New preprint on whether certified patch defenses survive model compression, on <a href="https://arxiv.org/abs/2612.10506" target="_blank" rel="noopener">arXiv</a>.</span></li>
         <li><time>Nov 2026</time><span>Preprint on what tokenizer comparisons measure, across Amharic and Hausa, is on <a href="https://arxiv.org/abs/2611.14818" target="_blank" rel="noopener">arXiv</a>.</span></li>
         <li><time>Nov 2026</time><span>Joined Dr. Maryam Bashir's group at FAST-NUCES as a Research Assistant.</span></li>
         <li><time>Oct 2026</time><span>Tagalog tokenization preprint is on <a href="https://arxiv.org/abs/2610.20859" target="_blank" rel="noopener">arXiv</a>.</span></li>
         <li><time>Aug 2026</time><span>Presented at the University of Alberta Research Symposium and CUE Summer Research Day.</span></li>
-        <li><time>Jun 2026</time><span>Started a Mitacs Globalink Research Internship in Edmonton, Canada.</span></li>
       </ul>
     </section>
 
     <section>
       <h2>Publications</h2>
       <ol class="pubs">
+        <li>
+          <a class="pub__title" href="https://arxiv.org/abs/2612.10506" target="_blank" rel="noopener">Certified Adversarial Patch Robustness under Model Compression: A Controlled Study of Quantization, Pruning and Knowledge Distillation</a>
+          <p class="pub__authors">Muhammad Abdullah Haroon, <b>Abdul Rehman Antall</b>, Muhammad Ali Hadi, Danyal Farhat</p>
+          <p class="pub__venue">arXiv preprint, 2026 · <a href="https://arxiv.org/pdf/2612.10506" target="_blank" rel="noopener">pdf</a></p>
+        </li>
         <li>
           <a class="pub__title" href="https://arxiv.org/abs/2611.14818" target="_blank" rel="noopener">What Do Tokenizer Comparisons Measure? Disentangling Granularity, Root Assignment, and Word-Level Readout across Amharic and Hausa</a>
           <p class="pub__authors"><b>Abdul Rehman Antall</b>, Baidya Nath Saha</p>
@@ -135,12 +139,34 @@
 
     <section>
       <h2>Projects</h2>
-      <ul class="projects">
-        <li><b>FourierLearn</b>, final-year project. Adaptive math lessons as narrated Manim animations, with every on-screen number checked by SymPy.</li>
-        <li><b>Victorian Story Generator</b>. A 2.5M-parameter decoder-only Transformer written from scratch in PyTorch. <a href="https://github.com/AbdulRehmanAntall/Decoder-Only-Transformer-Language-Model-From-Scratch-" target="_blank" rel="noopener">code</a></li>
-        <li><b>ScholarAssistant</b>. A RAG research agent over arXiv and Semantic Scholar with citation-grounded answers. <a href="https://github.com/AbdulRehmanAntall/ScholarAssistant" target="_blank" rel="noopener">code</a></li>
-        <li><b>AlignAI</b>. An LLM agent that books calendar slots and drafts email replies from plain chat.</li>
-      </ul>
+      <div class="projects">
+        <article>
+          <h3>FourierLearn</h3>
+          <p>Final-year project. Turns a prompt into a narrated, animated math lesson, with every on-screen number checked by SymPy.</p>
+          <p class="tags">LLMs · Manim · SymPy</p>
+        </article>
+        <article>
+          <h3><a href="https://github.com/AbdulRehmanAntall/Decoder-Only-Transformer-Language-Model-From-Scratch-" target="_blank" rel="noopener">Victorian Story Generator</a></h3>
+          <p>A 2.5M-parameter decoder-only Transformer written from scratch, served with temperature and top-k sampling.</p>
+          <p class="tags">PyTorch · Streamlit</p>
+        </article>
+        <article>
+          <h3><a href="https://github.com/AbdulRehmanAntall/ScholarAssistant" target="_blank" rel="noopener">ScholarAssistant</a></h3>
+          <p>A RAG research agent over arXiv and Semantic Scholar that answers questions with citations.</p>
+          <p class="tags">RAG · Sentence-BERT · FAISS</p>
+        </article>
+        <article>
+          <h3>AlignAI</h3>
+          <p>An LLM agent that books calendar slots and drafts email replies from plain chat, with end-to-end tests.</p>
+          <p class="tags">LLM agents · FastAPI · React</p>
+        </article>
+      </div>
+      <p class="more"><a href="https://github.com/AbdulRehmanAntall" target="_blank" rel="noopener">More on GitHub →</a></p>
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+      <p>Python, PyTorch, Hugging Face Transformers, LoRA, quantization, pruning, distillation, RAG, Whisper, SentencePiece, FastAPI, React, SQL</p>
     </section>
 
     <section>
